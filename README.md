@@ -67,15 +67,6 @@ Me gusta tomar un requerimiento de negocio y convertirlo en software que funcion
 
 ---
 
-## 📊 Estadísticas
-
-<p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=jvergara7&show_icons=true&count_private=true&hide_border=true" alt="Estadísticas de GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jvergara7&layout=compact&hide_border=true" alt="Lenguajes más usados" />
-</p>
-
----
-
 ## 📫 Contacto
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-johnvergara-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/johnvergara)
